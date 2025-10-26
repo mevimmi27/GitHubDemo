@@ -12,7 +12,7 @@ public class Sun {
 		
 		System.out.println(sum);
 		
-		System.out.println("I am first branch named update text");
+		System.out.println("I am master branch ");
 
 	}
 
