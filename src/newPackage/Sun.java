@@ -12,7 +12,7 @@ public class Sun {
 		
 		System.out.println(sum);
 		
-		System.out.println("I am master branch ");
+		System.out.println("I am second branch ");
 
 	}
 
